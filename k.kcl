@@ -1,0 +1,10 @@
+package {
+    name = "ffi_handle"
+    version = "0.1.0"
+    license = "MIT"
+}
+dependencies {}
+dev_dependencies {}
+build { entry = "ffi_handle.k" output = "build" }
+test { directory = "tests" }
+verification { directory = "verification" }
