@@ -1,6 +1,6 @@
 package {
     name = "ffi_handle"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K1021 K 原生句柄生命周期 (系统互操作 / 跨语言互操作)"
